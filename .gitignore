@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs and recordings
+logs/
+*.avi
+*.wav
+*.mp4
+
+# Model files (keep small models tracked for deployment)
+# yolov8n.pt - tracked (needed for deployment)
+# *.pt - large models can be excluded individually if needed
+*.pth
+*.h5
+*.pkl
+
+# Haar Cascade files (tracked - essential for deployment)
+# haarcascade_*.xml - tracked
+
+# Reference images
+# bao.jpg - tracked (example reference image)
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# PyAudio
+PyAudio*.whl

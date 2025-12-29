@@ -1,0 +1,9 @@
+opencv-python==4.11.0.86
+ultralytics==8.3.241
+numpy==2.4.0
+torch>=2.0.0
+torchvision>=0.15.0
+pyaudio>=0.2.14
+deepface>=0.0.93
+tf-keras>=2.20.0
+tensorflow>=2.20.0
